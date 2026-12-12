@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import { ScraperError, scrapeWebpage } from "@/lib/scraper";
 import { SummarizerError, summarizePageContent } from "@/lib/summarizer";
 
-export const runtime = "nodejs";
 export const maxDuration = 30;
 
 interface SummarizeRequestBody {
