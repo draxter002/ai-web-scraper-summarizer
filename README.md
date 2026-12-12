@@ -4,7 +4,8 @@ A simple, full-stack Next.js application that fetches a public webpage, extracts
 
 ## Live Demo
 
-- **Live App:** _Pending deployment (will be updated right after Vercel deployment)_
+- **Live App:** https://task-ochre-psi.vercel.app
+- **GitHub Repository:** https://github.com/draxter002/ai-web-scraper-summarizer
 
 ## Features
 
@@ -39,8 +40,8 @@ A simple, full-stack Next.js application that fetches a public webpage, extracts
 1. Clone the repository and move into the project directory:
 
    ```bash
-   git clone <your-repo-url>
-   cd task
+   git clone https://github.com/draxter002/ai-web-scraper-summarizer.git
+   cd ai-web-scraper-summarizer
    ```
 
 2. Install dependencies:
